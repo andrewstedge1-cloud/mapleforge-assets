@@ -1,0 +1,1 @@
+# mapleforge-assets
